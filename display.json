@@ -1,0 +1,13 @@
+{
+  "id": "Gate",
+  "name": "Noise Gate & Expander",
+  "icon": "\ud83d\udea7",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: NOISE GATE & EXPANDER \u2014 threshold/hysteresis dynamics gate (oaGate), hold/decay controls & sidechain ducking.",
+  "topic": "APK.audio/Gui/Display/Gate",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.Gate/index.html"
+}
