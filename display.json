@@ -9,5 +9,5 @@
   "description": "EVENT: NOISE GATE & EXPANDER \u2014 threshold/hysteresis dynamics gate (oaGate), hold/decay controls & sidechain ducking.",
   "topic": "APK.audio/Gui/Display/Gate",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.PROCESS.Gate/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Gate/index.html"
 }
