@@ -4,7 +4,7 @@ Is `AUDIO.PROCESS.Gate` deployed? Written by `.apk.scripts/smoke.py` from the mo
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 2/2 checks, since 2026-10-30 12:50 EDT
+**✅ PASS** — 2/2 checks, since 2026-10-30 12:51 EDT
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
@@ -13,4 +13,4 @@ Is `AUDIO.PROCESS.Gate` deployed? Written by `.apk.scripts/smoke.py` from the mo
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/AUDIO/AUDIO.PROCESS.Gate`
 
-<!-- smoke:sig 2124080f323b since 2026-10-30 12:50 EDT -->
+<!-- smoke:sig f891c0a4679f since 2026-10-30 12:51 EDT -->
