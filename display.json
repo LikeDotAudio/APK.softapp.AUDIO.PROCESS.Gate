@@ -4,11 +4,8 @@
   "icon": "🚧",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: NOISE GATE & EXPANDER — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The noise gate runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Gate/oaGate.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.PROCESS.Gate/index.html",
+  "route": "#/gate",
+  "description": "EVENT: NOISE GATE & EXPANDER — a launcher entry for the desk window Noise Gate (route #/gate): the noise gate / expander runs in AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Gate/oaGate.js). This folder holds no engine and publishes nothing; opening the tile opens that window (launcher pointer, PLAN-3415.01 convention).",
   "entry": "index.html",
   "tech": "web"
 }
