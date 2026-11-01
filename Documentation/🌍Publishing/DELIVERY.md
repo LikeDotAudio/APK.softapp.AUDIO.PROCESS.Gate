@@ -27,3 +27,6 @@ How it is built, tested and shipped, and where it lands.
 - **ROADMAP.md as a second roadmap page** — Kept by design (PRINCIPLES.md): it is the wiki lane's index and holds no plan; it points at the monorepo's `roadmap.htm`, as the house rule says.
 
 Tested: OsApi `walk_project()` on this folder (route carried, entry found, stage 01); `apk-palette.css` present and its test passing in WEB.Frontend-Assets (`node SRC/FrontEnd/shared/apk-palette.test.js`); AUDIO.Sampler `npm test` green (the effect's own tests).
+
+## Releases
+- **Released `2.0.0`, tag `v2.0.0`** (2026-11-01, ROAD-3452, the owner's V2) — no SDK pin; every manifest says 2.0.0; GitHub release `v2.0.0`.
