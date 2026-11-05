@@ -36,5 +36,41 @@
       </div>
     </main>
   </div>
+  <!-- The SDK: the ? help (F1) says what this pointer is and where the real controls are. -->
+  <script src="./vendor/apk-contracts/apk-contracts.global.js"></script>
+  <script src="./vendor/apk-softapp/apk-softapp.js"></script>
+  <script>
+    if (window.APKSoftapp) window.APKSoftapp.describe({
+      "name": "Gate.Like.Audio — Noise Gate & Expander",
+      "does": "A launcher pointer: no interface or engine here. Noise Gate runs inside the Sampler (the gate plugin, libControl/Effects/Gate/oaGate.js).",
+      "inputs": [
+        {
+          "name": "Audio",
+          "from": "each Sampler channel strip (in the Sampler, not this page)",
+          "kind": "audio"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Audio",
+          "to": "back into the Sampler mix (in the Sampler, not this page)",
+          "kind": "audio"
+        }
+      ],
+      "controls": [
+        {
+          "name": "Open the Sampler",
+          "how": "the link on this page; from the Launch Pad the tile opens the desk window Noise Gate (route #/gate)"
+        },
+        {
+          "name": "Noise Gate faceplate",
+          "how": "Threshold, Range, Ratio, Knee, Hysteresis, Attack, Hold, Release"
+        }
+      ],
+      "problems": [
+        "http_not_found"
+      ]
+    });
+  </script>
 </body>
 </html>
